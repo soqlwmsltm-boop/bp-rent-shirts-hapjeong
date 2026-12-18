@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://shirts-hapjeong.xyz/sitemap.xml
-Sitemap: https://shirts-hapjeong.xyz/sitemap-pages.xml
 Sitemap: https://shirts-hapjeong.xyz/sitemap-index.xml
+
+Sitemap: https://shirts-hapjeong.xyz/sitemap-pages.xml
